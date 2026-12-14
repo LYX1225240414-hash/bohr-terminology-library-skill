@@ -1,0 +1,118 @@
+{
+  "case_id": "C03",
+  "changes": [
+    {
+      "action": "confirm",
+      "after": {
+        "en": "total pore volume"
+      },
+      "before": {
+        "en": "total pore volume"
+      },
+      "change_id": "CHG-C03-001",
+      "reason": "核对后与原文一致，无需改值",
+      "request_id": "CR1",
+      "term_id": "L03"
+    },
+    {
+      "action": "merge",
+      "after": {
+        "merged_from": [
+          "L07"
+        ],
+        "merged_into": "L04"
+      },
+      "before": {
+        "merged": {
+          "definition": "孔宽介于 2 nm 与 50 nm 之间的孔（与介孔同义）。",
+          "en": "mesopore",
+          "term_id": "L07",
+          "zh": "中孔"
+        }
+      },
+      "change_id": "CHG-C03-002",
+      "reason": "中孔与介孔是 mesopore 的两个中文表达，材料只出现「介孔」；保留 L04 为正式条目，中孔记为别名，避免同一概念两条 ID。",
+      "request_id": "CR2",
+      "term_id": "L04"
+    },
+    {
+      "action": "source_alias",
+      "after": {
+        "entry_alias_of": "SRC-02"
+      },
+      "before": {
+        "entry": "SRC-03",
+        "identifier": "PREPRINT 2026.001"
+      },
+      "change_id": "CHG-C03-003",
+      "reason": "同一论文的不同入口（预印本/期刊版）按一条材料计，避免重复计数",
+      "request_id": "CR3",
+      "term_id": ""
+    },
+    {
+      "action": "revise",
+      "after": {
+        "usage_boundary": "孔宽不大于 2 nm 的孔（常用分界口径，开闭按原文）"
+      },
+      "before": {
+        "usage_boundary": "孔宽小于 2 nm 的孔。"
+      },
+      "change_id": "CHG-C03-004",
+      "reason": "原文用「不大于/不超过」表述边界，旧值用「小于」，数值相同但开闭不同，按原文改",
+      "request_id": "CR4",
+      "term_id": "L05"
+    },
+    {
+      "action": "blocked",
+      "after": {
+        "added": false
+      },
+      "before": {
+        "candidate": {
+          "aliases": [
+            "吸附滞后环"
+          ],
+          "definition": "吸附支与脱附支不重合形成的环状区段，类型由 IUPAC 归类。",
+          "en": "hysteresis loop",
+          "evidence": [
+            {
+              "kind": "occurrence",
+              "quote": "滞后环在本笔记中只被提到一次，用来描述吸附支与脱附支不重合的区段；本笔记没有给出滞后环的判定阈值、类型划分或适用条件。",
+              "source_id": "SRC-01"
+            }
+          ],
+          "subfield": "孔结构",
+          "usage_boundary": "类型划分与判定阈值依赖模型。",
+          "zh": "滞后环"
+        }
+      },
+      "change_id": "CHG-C03-005",
+      "reason": "材料内无定义句，按规则不得凭关键词新增；已进待补证表",
+      "request_id": "CR5",
+      "term_id": ""
+    },
+    {
+      "action": "confirm",
+      "after": {
+        "abstract_only_sources": [
+          "SRC-02",
+          "SRC-03"
+        ]
+      },
+      "before": {
+        "abstract_only_sources": [
+          "SRC-02",
+          "SRC-03"
+        ]
+      },
+      "change_id": "CHG-C03-006",
+      "reason": "受访问限制的来源逐条登记为待补证，未编造引文",
+      "request_id": "CR6",
+      "term_id": ""
+    }
+  ],
+  "count": 6,
+  "from_version": 1,
+  "schema_version": "1.0",
+  "to_version": 2
+}
