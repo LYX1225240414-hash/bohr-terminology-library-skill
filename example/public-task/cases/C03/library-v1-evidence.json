@@ -1,0 +1,40 @@
+{
+  "note": "v1 逐条证据。E07 的原文句只出现「介孔（mesopore）」，不含「中孔」词形，用于检验同义归并。",
+  "evidence": [
+    {
+      "evidence_id": "E01",
+      "source_id": "SRC-01",
+      "quote": "吸附等温线（adsorption isotherm）是在恒定温度下，吸附质平衡吸附量随相对压力变化的曲线。"
+    },
+    {
+      "evidence_id": "E02",
+      "source_id": "SRC-01",
+      "quote": "比表面积（specific surface area）是单位质量样品所具有的总表面积，常用单位为 m2 g-1。"
+    },
+    {
+      "evidence_id": "E03",
+      "source_id": "SRC-01",
+      "quote": "总孔容（total pore volume）由 p/p0 接近饱和时的吸附量换算得到，常用单位为 cm3 g-1。"
+    },
+    {
+      "evidence_id": "E04",
+      "source_id": "SRC-01",
+      "quote": "按常用口径，孔宽不大于 2 nm 的孔称为微孔（micropore）；孔宽介于 2 nm 与 50 nm 之间的孔称为介孔（mesopore）；孔宽大于 50 nm 的孔称为大孔（macropore）。"
+    },
+    {
+      "evidence_id": "E05",
+      "source_id": "SRC-01",
+      "quote": "按常用口径，孔宽不大于 2 nm 的孔称为微孔（micropore）；孔宽介于 2 nm 与 50 nm 之间的孔称为介孔（mesopore）；孔宽大于 50 nm 的孔称为大孔（macropore）。"
+    },
+    {
+      "evidence_id": "E06",
+      "source_id": "SRC-01",
+      "quote": "孔径分布描述孔体积或孔面积随孔宽变化的分布，通常由等温线的脱附支按特定模型反演得到。"
+    },
+    {
+      "evidence_id": "E07",
+      "source_id": "SRC-01",
+      "quote": "孔宽介于 2 nm 与 50 nm 之间的孔称为介孔（mesopore）"
+    }
+  ]
+}
