@@ -1,0 +1,42 @@
+{
+  "case_id": "C01",
+  "changes": [
+    {
+      "action": "revise",
+      "after": {
+        "en": "total pore volume"
+      },
+      "before": {
+        "en": "pore diameter"
+      },
+      "change_id": "CHG-C01-001",
+      "reason": "按原文同句对照修正英文，旧值保留在 before 中可回查",
+      "request_id": "",
+      "term_id": "L03"
+    },
+    {
+      "action": "merge",
+      "after": {
+        "merged_from": [
+          "L05"
+        ],
+        "merged_into": "L04"
+      },
+      "before": {
+        "duplicate": {
+          "en": "micropore",
+          "term_id": "L05",
+          "zh": "微孔"
+        }
+      },
+      "change_id": "CHG-C01-002",
+      "reason": "同一概念重复登记；保留 ID 较小者，别名并入 aliases 以免检索丢失",
+      "request_id": "",
+      "term_id": "L04"
+    }
+  ],
+  "count": 2,
+  "from_version": 1,
+  "schema_version": "1.0",
+  "to_version": 1
+}
