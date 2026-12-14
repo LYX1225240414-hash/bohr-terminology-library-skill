@@ -1,0 +1,26 @@
+{
+  "case_id": "C02",
+  "count": 1,
+  "note": "来源卡与 sources.json 是同一份材料的阅读版与结构化版，按一条计，不重复计数。",
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "access": "full_text",
+      "declared_in": "sources.json",
+      "entry_alias_of": null,
+      "entry_group": "note-self-2026-014",
+      "identifier": "NOTE-SELF-2026-014",
+      "kind": "self_authored_note",
+      "language": "zh-Hans",
+      "note": "自编流程验证材料，不构成学术出处；术语的权威性需外部来源补证。",
+      "path": "materials/reading-note-01.md",
+      "read_scope": "全文（6 节，含未展开点）",
+      "resolved": true,
+      "sha256_actual": "2f8862df6fc410a2624c5b2e63357ba819b3b50a8b7a411da9ec50fd8171ba55",
+      "sha256_declared": "2f8862df6fc410a2624c5b2e63357ba819b3b50a8b7a411da9ec50fd8171ba55",
+      "source_id": "SRC-01",
+      "title": "阅读笔记 01｜氮气吸附表征中的常用量",
+      "year": 2026
+    }
+  ]
+}
