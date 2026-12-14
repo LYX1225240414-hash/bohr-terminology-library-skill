@@ -1,0 +1,175 @@
+{
+  "case_id": "C02",
+  "count": 10,
+  "evidence": [
+    {
+      "evidence_id": "EVD-SRC-01-001",
+      "locator": {
+        "char_end": 214,
+        "char_start": 161,
+        "line_end": 9,
+        "line_start": 9,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "吸附等温线（adsorption isotherm）是在恒定温度下，吸附质平衡吸附量随相对压力变化的曲线。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0001"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-002",
+      "locator": {
+        "char_end": 282,
+        "char_start": 260,
+        "line_end": 11,
+        "line_start": 11,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "不同温度下测得的曲线不能合并成一条曲线比较。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0001"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-003",
+      "locator": {
+        "char_end": 351,
+        "char_start": 295,
+        "line_end": 15,
+        "line_start": 15,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "比表面积（specific surface area）是单位质量样品所具有的总表面积，常用单位为 m2 g-1。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0002"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-004",
+      "locator": {
+        "char_end": 407,
+        "char_start": 353,
+        "line_end": 17,
+        "line_start": 17,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "多点 BET 法在 0.05 至 0.30 的相对压力区间取点计算比表面积；低于此区间时取点不足会低估结果。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0002"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-005",
+      "locator": {
+        "char_end": 462,
+        "char_start": 420,
+        "line_end": 21,
+        "line_start": 21,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "孔径分布描述孔体积或孔面积随孔宽变化的分布，通常由等温线的脱附支按特定模型反演得到。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0003"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-006",
+      "locator": {
+        "char_end": 622,
+        "char_start": 521,
+        "line_end": 27,
+        "line_start": 27,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "按常用口径，孔宽不大于 2 nm 的孔称为微孔（micropore）；孔宽介于 2 nm 与 50 nm 之间的孔称为介孔（mesopore）；孔宽大于 50 nm 的孔称为大孔（macropore）。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0004"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-007",
+      "locator": {
+        "char_end": 656,
+        "char_start": 624,
+        "line_end": 29,
+        "line_start": 29,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "微孔材料的吸附等温线在低相对压力区上升很快，这是微孔填充的表现。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0004"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-008",
+      "locator": {
+        "char_end": 622,
+        "char_start": 521,
+        "line_end": 27,
+        "line_start": 27,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "按常用口径，孔宽不大于 2 nm 的孔称为微孔（micropore）；孔宽介于 2 nm 与 50 nm 之间的孔称为介孔（mesopore）；孔宽大于 50 nm 的孔称为大孔（macropore）。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0005"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-009",
+      "locator": {
+        "char_end": 724,
+        "char_start": 667,
+        "line_end": 33,
+        "line_start": 33,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "总孔容（total pore volume）由 p/p0 接近饱和时的吸附量换算得到，常用单位为 cm3 g-1。",
+      "source_id": "SRC-01",
+      "term_ids": [
+        "TRM-C02-0006"
+      ],
+      "verified": true
+    },
+    {
+      "evidence_id": "EVD-SRC-01-010",
+      "locator": {
+        "char_end": 836,
+        "char_start": 777,
+        "line_end": 39,
+        "line_start": 39,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "quote": "滞后环在本笔记中只被提到一次，用来描述吸附支与脱附支不重合的区段；本笔记没有给出滞后环的判定阈值、类型划分或适用条件。",
+      "source_id": "SRC-01",
+      "term_ids": [],
+      "verified": true
+    }
+  ],
+  "schema_version": "1.0"
+}
