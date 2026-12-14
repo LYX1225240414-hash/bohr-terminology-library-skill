@@ -1,0 +1,19 @@
+{
+  "note": "来源卡与本文件是同一份材料的阅读版与结构化版，按一条计，不重复计数。",
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "kind": "self_authored_note",
+      "title": "阅读笔记 01｜氮气吸附表征中的常用量",
+      "year": 2026,
+      "identifier": "NOTE-SELF-2026-014",
+      "language": "zh-Hans",
+      "access": "full_text",
+      "read_scope": "全文（6 节，含未展开点）",
+      "path": "materials/reading-note-01.md",
+      "sha256": "2f8862df6fc410a2624c5b2e63357ba819b3b50a8b7a411da9ec50fd8171ba55",
+      "entry_group": "note-self-2026-014",
+      "note": "自编流程验证材料，不构成学术出处；术语的权威性需外部来源补证。"
+    }
+  ]
+}
