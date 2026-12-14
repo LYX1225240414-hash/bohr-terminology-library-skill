@@ -1,0 +1,46 @@
+{
+  "case_id": "C02",
+  "counts": {
+    "changes": 0,
+    "evidence": 10,
+    "issues": 2,
+    "pending": 3,
+    "sources": 1,
+    "terms": 6
+  },
+  "inputs": [
+    {
+      "path": "candidates.json",
+      "sha256": "5db8bdddccb21beb8db3bbb45b59e9e1e76899e9010326edc20ec602fdc20fc5"
+    },
+    {
+      "path": "input.json",
+      "sha256": "5dc48eff525ffdb7b3eeb35b581f9ab89a175223be699d5ec3f6043e72209c3f"
+    },
+    {
+      "path": "materials/reading-note-01.md",
+      "sha256": "2f8862df6fc410a2624c5b2e63357ba819b3b50a8b7a411da9ec50fd8171ba55"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "8b78a67ee8b5ded60ea60e0b8e106540ec2c90e5a071ed2b888e119df0e210cb"
+    }
+  ],
+  "mode": "build",
+  "network": false,
+  "notes": [
+    "产物不含墙钟时间，保证同输入逐字节可复现；耗时打印在终端。"
+  ],
+  "python": "3.13",
+  "schema_version": "1.0",
+  "status": "ok",
+  "steps": [
+    "build: 候选取词/证据定位/去重/状态判定"
+  ],
+  "tool": "termlib/1.0 (python stdlib only)",
+  "unfinished": [
+    "keyword_only_occurrence",
+    "no_source",
+    "pair_not_in_material"
+  ]
+}
