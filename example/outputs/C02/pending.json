@@ -1,0 +1,48 @@
+{
+  "case_id": "C02",
+  "count": 3,
+  "library_version": 1,
+  "pending": [
+    {
+      "detail": "材料只给出中文侧定义，中英对应未在同一句出现，需外部来源核对",
+      "evidence_ids": [
+        "EVD-SRC-01-005"
+      ],
+      "kind": "term",
+      "next_step": "用权威来源核对中英对应，确认后转为 verified_pair_in_material",
+      "observed_in": "",
+      "pending_id": "PND-C02-001",
+      "reason": "材料只给出中文侧定义，中英对应未在原文同句出现，需外部来源核对。",
+      "reason_code": "pair_not_in_material",
+      "status": "open",
+      "zh": "孔径分布"
+    },
+    {
+      "detail": "材料内只出现词形（kind=occurrence），不能据关键词出现推定义",
+      "evidence_ids": [
+        "EVD-SRC-01-010"
+      ],
+      "kind": "term",
+      "next_step": "补定义句或用法句，或取得可定义该词的权威来源",
+      "observed_in": "",
+      "pending_id": "PND-C02-002",
+      "reason": "原文只出现词形、没有给出定义或用法，不足以建立词条。",
+      "reason_code": "keyword_only_occurrence",
+      "status": "open",
+      "zh": "滞后环"
+    },
+    {
+      "detail": "候选取自记忆或题面，材料内无来源记录",
+      "evidence_ids": [],
+      "kind": "term",
+      "next_step": "补到可回查的原文（定义句 + 位置）后再收录",
+      "observed_in": "",
+      "pending_id": "PND-C02-003",
+      "reason": "旧表条目没有任何来源记录。",
+      "reason_code": "no_source",
+      "status": "open",
+      "zh": "单层吸附容量"
+    }
+  ],
+  "schema_version": "1.0"
+}
