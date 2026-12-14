@@ -1,0 +1,83 @@
+{
+  "library_version": 1,
+  "note": "C01 审计后的整理版（v1）：7 行，含一条同义表达（中孔/介孔）与一条边界开闭待核。",
+  "terms": [
+    {
+      "term_id": "L01",
+      "zh": "吸附等温线",
+      "en": "adsorption isotherm",
+      "subfield": "气体吸附表征",
+      "definition": "恒温下平衡吸附量随相对压力变化的曲线。",
+      "usage_boundary": "须注明温度与吸附质。",
+      "aliases": ["等温吸附线"],
+      "evidence_id": "E01",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L02",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "气体吸附表征",
+      "definition": "单位质量样品的总表面积。",
+      "usage_boundary": "须写明 BET 取点区间。",
+      "aliases": ["比表面"],
+      "evidence_id": "E02",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L03",
+      "zh": "总孔容",
+      "en": "total pore volume",
+      "subfield": "孔结构",
+      "definition": "样品中孔的体积总量，常用单位 cm3 g-1。",
+      "usage_boundary": "不含颗粒间空隙。",
+      "aliases": ["孔容"],
+      "evidence_id": "E03",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L04",
+      "zh": "介孔",
+      "en": "mesopore",
+      "subfield": "孔结构",
+      "definition": "孔宽介于 2 nm 与 50 nm 之间的孔。",
+      "usage_boundary": "分界口径须注明来源。",
+      "aliases": [],
+      "evidence_id": "E04",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L05",
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "孔结构",
+      "definition": "孔宽小于 2 nm 的孔。",
+      "usage_boundary": "孔宽小于 2 nm 的孔。",
+      "aliases": [],
+      "evidence_id": "E05",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L06",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subfield": "孔结构",
+      "definition": "孔体积或孔面积随孔宽变化的分布。",
+      "usage_boundary": "不同模型结果不可互比。",
+      "aliases": [],
+      "evidence_id": "E06",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L07",
+      "zh": "中孔",
+      "en": "mesopore",
+      "subfield": "孔结构",
+      "definition": "孔宽介于 2 nm 与 50 nm 之间的孔（与介孔同义）。",
+      "usage_boundary": "与介孔同义，报告中二者择一使用。",
+      "aliases": [],
+      "evidence_id": "E07",
+      "origin": "existing"
+    }
+  ]
+}
