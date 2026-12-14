@@ -1,0 +1,133 @@
+{
+  "candidates": [
+    {
+      "zh": "吸附等温线",
+      "en": "adsorption isotherm",
+      "subfield": "气体吸附表征",
+      "definition": "恒温下，吸附质在固体表面上的平衡吸附量随相对压力 p/p0 变化的曲线，用于推断孔结构与表面性质。",
+      "usage_boundary": "必须注明温度、吸附质与单位质量基准；不同温度测得的等温线不可合并为一条比较。",
+      "aliases": ["等温吸附线"],
+      "evidence": [
+        {
+          "source_id": "SRC-01",
+          "kind": "definition",
+          "quote": "吸附等温线（adsorption isotherm）是在恒定温度下，吸附质平衡吸附量随相对压力变化的曲线。"
+        },
+        {
+          "source_id": "SRC-01",
+          "kind": "usage",
+          "quote": "不同温度下测得的曲线不能合并成一条曲线比较。"
+        }
+      ]
+    },
+    {
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "气体吸附表征",
+      "definition": "单位质量样品所具有的总表面积，常由多点 BET 法在 0.05 至 0.30 的相对压力区间取点计算，单位 m2 g-1。",
+      "usage_boundary": "只代表吸附质可及的表面；微孔材料易被低估，报告须写明取点区间与所用模型。",
+      "aliases": ["比表面"],
+      "evidence": [
+        {
+          "source_id": "SRC-01",
+          "kind": "definition",
+          "quote": "比表面积（specific surface area）是单位质量样品所具有的总表面积，常用单位为 m2 g-1。"
+        },
+        {
+          "source_id": "SRC-01",
+          "kind": "usage",
+          "quote": "多点 BET 法在 0.05 至 0.30 的相对压力区间取点计算比表面积；低于此区间时取点不足会低估结果。"
+        }
+      ]
+    },
+    {
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subfield": "孔结构",
+      "definition": "孔体积或孔面积随孔宽变化的分布，通常由等温线的脱附支按选定模型反演得到。",
+      "usage_boundary": "不同模型给出的结果不可直接互比；换模型必须重算，不与另一条吸附支的结果混用。",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "SRC-01",
+          "kind": "definition",
+          "quote": "孔径分布描述孔体积或孔面积随孔宽变化的分布，通常由等温线的脱附支按特定模型反演得到。"
+        }
+      ]
+    },
+    {
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "孔结构",
+      "definition": "孔宽不大于 2 nm 的孔；其吸附在低相对压力区即快速上升，表现为微孔填充。",
+      "usage_boundary": "孔宽分界按常用口径，引用时须写明 2 nm 的开闭表述，避免与严格小于混用。",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "SRC-01",
+          "kind": "definition",
+          "quote": "按常用口径，孔宽不大于 2 nm 的孔称为微孔（micropore）；孔宽介于 2 nm 与 50 nm 之间的孔称为介孔（mesopore）；孔宽大于 50 nm 的孔称为大孔（macropore）。"
+        },
+        {
+          "source_id": "SRC-01",
+          "kind": "usage",
+          "quote": "微孔材料的吸附等温线在低相对压力区上升很快，这是微孔填充的表现。"
+        }
+      ]
+    },
+    {
+      "zh": "介孔",
+      "en": "mesopore",
+      "subfield": "孔结构",
+      "definition": "孔宽介于 2 nm 与 50 nm 之间的孔。",
+      "usage_boundary": "与微孔、大孔的界线依赖所选分界口径；报告中须注明口径来源，不跨口径比较。",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "SRC-01",
+          "kind": "definition",
+          "quote": "按常用口径，孔宽不大于 2 nm 的孔称为微孔（micropore）；孔宽介于 2 nm 与 50 nm 之间的孔称为介孔（mesopore）；孔宽大于 50 nm 的孔称为大孔（macropore）。"
+        }
+      ]
+    },
+    {
+      "zh": "总孔容",
+      "en": "total pore volume",
+      "subfield": "孔结构",
+      "definition": "由 p/p0 接近饱和时的吸附量换算得到的全部孔体积，单位 cm3 g-1。",
+      "usage_boundary": "不包含颗粒之间的空隙；压实或研磨会改变颗粒间空隙，但不改变总孔容。",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "SRC-01",
+          "kind": "definition",
+          "quote": "总孔容（total pore volume）由 p/p0 接近饱和时的吸附量换算得到，常用单位为 cm3 g-1。"
+        }
+      ]
+    },
+    {
+      "zh": "滞后环",
+      "en": "hysteresis loop",
+      "subfield": "孔结构",
+      "definition": "吸附支与脱附支不重合形成的环状区段。",
+      "usage_boundary": "类型划分与判定阈值依赖模型，本材料未给出。",
+      "aliases": ["吸附滞后环"],
+      "evidence": [
+        {
+          "source_id": "SRC-01",
+          "kind": "occurrence",
+          "quote": "滞后环在本笔记中只被提到一次，用来描述吸附支与脱附支不重合的区段；本笔记没有给出滞后环的判定阈值、类型划分或适用条件。"
+        }
+      ]
+    },
+    {
+      "zh": "单层吸附容量",
+      "en": "monolayer capacity",
+      "subfield": "气体吸附表征",
+      "definition": "吸附质在表面铺满单分子层时所对应的吸附量。",
+      "usage_boundary": "依赖 BET 取点区间与分子截面积取值。",
+      "aliases": [],
+      "evidence": []
+    }
+  ]
+}
