@@ -6,6 +6,7 @@
   "sources": [
     {
       "access": "full_text",
+      "access_status": "read",
       "declared_in": "sources.json",
       "entry_alias_of": null,
       "entry_group": "note-self-2026-014",
@@ -24,6 +25,7 @@
     },
     {
       "access": "abstract_only",
+      "access_status": "unread",
       "declared_in": "sources.json",
       "entry_alias_of": null,
       "entry_group": "paper-2026-001",
@@ -42,6 +44,7 @@
     },
     {
       "access": "abstract_only",
+      "access_status": "unread",
       "declared_in": "sources.json",
       "entry_alias_of": null,
       "entry_group": "paper-2026-001",
