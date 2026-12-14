@@ -1,0 +1,32 @@
+{
+  "case_id": "C01",
+  "count": 2,
+  "library_version": 1,
+  "pending": [
+    {
+      "detail": "引文在 SRC-01 中未命中：单层吸附容量（monolayer capacity）指吸附质在表面铺满单分子层时",
+      "evidence_ids": [],
+      "kind": "term",
+      "next_step": "换用可回查原文，或降级为待补证",
+      "observed_in": "SRC-01",
+      "pending_id": "PND-C01-001",
+      "reason": "旧表引用的证据在来源中无法复现。",
+      "reason_code": "evidence_unverifiable",
+      "status": "open",
+      "zh": "单层吸附容量"
+    },
+    {
+      "detail": "旧表条目无来源记录",
+      "evidence_ids": [],
+      "kind": "term",
+      "next_step": "补到可回查的原文后再收录，暂不进入正式表",
+      "observed_in": "",
+      "pending_id": "PND-C01-002",
+      "reason": "旧表条目没有任何来源记录。",
+      "reason_code": "no_source",
+      "status": "open",
+      "zh": "滞后环"
+    }
+  ],
+  "schema_version": "1.0"
+}
