@@ -1,0 +1,55 @@
+{
+  "case_id": "C03",
+  "counts": {
+    "changes": 6,
+    "evidence": 8,
+    "issues": 2,
+    "pending": 4,
+    "sources": 3,
+    "terms": 6
+  },
+  "inputs": [
+    {
+      "path": "../C01/materials/reading-note-01.md",
+      "sha256": "2f8862df6fc410a2624c5b2e63357ba819b3b50a8b7a411da9ec50fd8171ba55"
+    },
+    {
+      "path": "../C01/sources.json",
+      "sha256": "58f07e9e06149dcf5ff4d907856029b2538876ba3b206ef39ba85376628f4489"
+    },
+    {
+      "path": "change-requests.json",
+      "sha256": "7f9b6e1ed0d38e7ea793adb56ff2b61ae2f5e5716102e2f6d0ee58e66381c598"
+    },
+    {
+      "path": "input.json",
+      "sha256": "c95208ac9206bde213fd31618c7cb001c8ab997e277578ac59c8ba78efaf7c9b"
+    },
+    {
+      "path": "library-v1-evidence.json",
+      "sha256": "e2331ced03b20ba4feef52d23617207e7fa543add5d8950b20c149f6069da916"
+    },
+    {
+      "path": "library-v1.json",
+      "sha256": "f0a04b63638773c5220c77daa296ec60d322372c54635076dfec02f9199095ba"
+    }
+  ],
+  "mode": "maintain",
+  "network": false,
+  "notes": [
+    "来源去重：1 条入口并入同论文主条目，证据计数不受影响。",
+    "产物不含墙钟时间，保证同输入逐字节可复现；耗时打印在终端。"
+  ],
+  "python": "3.13",
+  "schema_version": "1.0",
+  "status": "ok",
+  "steps": [
+    "maintain: 先审计再按 change-requests 执行六类请求"
+  ],
+  "tool": "termlib/1.0 (python stdlib only)",
+  "unfinished": [
+    "abstract_only",
+    "boundary_conflict",
+    "keyword_only_occurrence"
+  ]
+}
