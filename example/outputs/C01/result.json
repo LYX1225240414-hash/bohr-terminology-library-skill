@@ -1,0 +1,181 @@
+{
+  "case_id": "C01",
+  "evidence": [
+    {
+      "evidence_id": "EVD-SRC-01-001",
+      "locator": {
+        "char_end": 214,
+        "char_start": 161,
+        "line_end": 9,
+        "line_start": 9,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-002",
+      "locator": {
+        "char_end": 351,
+        "char_start": 295,
+        "line_end": 15,
+        "line_start": 15,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-003",
+      "locator": {
+        "char_end": 724,
+        "char_start": 667,
+        "line_end": 33,
+        "line_start": 33,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-004",
+      "locator": {
+        "char_end": 622,
+        "char_start": 521,
+        "line_end": 27,
+        "line_start": 27,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-005",
+      "locator": {
+        "char_end": 656,
+        "char_start": 624,
+        "line_end": 29,
+        "line_start": 29,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    }
+  ],
+  "result": {
+    "changes_count": 2,
+    "domain": "多孔材料的气体吸附与孔结构表征",
+    "evidence_count": 5,
+    "issues": [
+      {
+        "code": "concept_mismatch",
+        "detail": "原文把「孔容」与「total pore volume」对照，旧表写作「pore diameter」",
+        "issue_id": "ISS-C01-001",
+        "severity": "warning",
+        "where": "L03"
+      },
+      {
+        "code": "duplicate_form",
+        "detail": "与 L04 词形归一后相同，旧表重复登记",
+        "issue_id": "ISS-C01-002",
+        "severity": "warning",
+        "where": "L05"
+      },
+      {
+        "code": "quote_not_found",
+        "detail": "引文在 SRC-01 中未命中：单层吸附容量（monolayer capacity）指吸附质在表面铺满单分子层时",
+        "issue_id": "ISS-C01-003",
+        "severity": "warning",
+        "where": "L06"
+      },
+      {
+        "code": "no_source",
+        "detail": "旧表条目无任何来源记录",
+        "issue_id": "ISS-C01-004",
+        "severity": "warning",
+        "where": "L07"
+      }
+    ],
+    "issues_count": 4,
+    "library_version": 1,
+    "mode": "audit",
+    "pending": [
+      {
+        "pending_id": "PND-C01-001",
+        "reason_code": "evidence_unverifiable",
+        "zh": "单层吸附容量"
+      },
+      {
+        "pending_id": "PND-C01-002",
+        "reason_code": "no_source",
+        "zh": "滞后环"
+      }
+    ],
+    "pending_count": 2,
+    "review_status_counts": {
+      "needs_external_source": 1,
+      "verified_pair_in_material": 4
+    },
+    "sources_count": 3,
+    "subfield": "气体吸附表征",
+    "table": [
+      {
+        "en": "adsorption isotherm",
+        "evidence_ids": [
+          "EVD-SRC-01-001"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "气体吸附表征",
+        "term_id": "L01",
+        "zh": "吸附等温线"
+      },
+      {
+        "en": "specific surface area",
+        "evidence_ids": [
+          "EVD-SRC-01-002"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "气体吸附表征",
+        "term_id": "L02",
+        "zh": "比表面积"
+      },
+      {
+        "en": "total pore volume",
+        "evidence_ids": [
+          "EVD-SRC-01-003"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "孔结构",
+        "term_id": "L03",
+        "zh": "孔容"
+      },
+      {
+        "en": "micropore",
+        "evidence_ids": [
+          "EVD-SRC-01-004",
+          "EVD-SRC-01-005"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "孔结构",
+        "term_id": "L04",
+        "zh": "微孔"
+      },
+      {
+        "en": "monolayer capacity",
+        "evidence_ids": [],
+        "review_status": "needs_external_source",
+        "subfield": "气体吸附表征",
+        "term_id": "L06",
+        "zh": "单层吸附容量"
+      }
+    ],
+    "terms_count": 5
+  },
+  "status": "ok",
+  "uncertainties": [
+    "1 条缺可回查证据，已降级为 needs_external_source 并留表待补。",
+    "来源 SRC-02, SRC-03 仅摘要级访问，相关结论不外推到全文。",
+    "来源 SRC-01 为自编流程验证材料，不构成学术出处。",
+    "2 条待补证项的原因码与下一步见 pending.json，不因数量目标凑数。"
+  ]
+}
