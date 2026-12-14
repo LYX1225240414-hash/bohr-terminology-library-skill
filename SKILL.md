@@ -137,7 +137,18 @@ python3 /skills/weekly-skill/scripts/verify_outputs.py <out_dir> <case.json>  # 
 
 ### 3.3 `sources.json`
 
-`sources[]` 单条：`source_id`、`kind`、`title`、`year`、`identifier`、`language`、`access`、`read_scope`、`path`、`declared_in`、`sha256_declared`、`sha256_actual`、`resolved`、`entry_group`、`entry_alias_of`、`note`。`sha256_actual` 由本 Skill 现场计算，与声明值不等即视为来源被改动。
+`sources[]` 单条：`source_id`、`kind`、`title`、`year`、`identifier`、`language`、`access`、`access_status`、`read_scope`、`path`、`declared_in`、`sha256_declared`、`sha256_actual`、`resolved`、`entry_group`、`entry_alias_of`、`note`。`sha256_actual` 由本 Skill 现场计算，与声明值不等即视为来源被改动。
+
+`access_status` 用题面口径四值，判定是机械的：
+
+| `access_status` | 判定条件 | 后果 |
+|---|---|---|
+| `read` | 有本地文件、`access=full_text`、可读 | 可作为定义依据 |
+| `unread` | 有来源条目但只有摘要级访问（`access=abstract_only`）或声明了未读范围 | 只登记，不据其定义术语 |
+| `missing` | 未提供本地文件，也没有可用入口 | 记待补证，不外推 |
+| `access_failed` | 声明了路径但文件不存在/不可读 | 记待补证，`status=partial` |
+
+概念确实不对应单独记为 `concept_mismatch`（术语级原因码），与上面的来源访问状态分开记，避免把"访问不到"和"概念不同"混为一谈。
 
 ### 3.4 `evidence.json`
 
@@ -153,6 +164,7 @@ python3 /skills/weekly-skill/scripts/verify_outputs.py <out_dir> <case.json>  # 
 ### 3.6 `run-log.json`
 
 `case_id`、`mode`、`tool`、`network`（恒 `false`）、`python`、`steps`、`inputs[]`（`{path, sha256}`）、`counts`、`status`、`unfinished`（待补证原因码去重列表）、`notes`。
+运行与维护记录的口径：`inputs` 是本次实际读取的公开输入（含 SHA-256），**原始输出**即本次写出的 8 件产物（重跑只写新目录、不覆盖旧目录，便于逐字节比对），修改记录见 `changes.json`（`before`/`after`），执行条件见 `python`/`tool`/`network`/`steps`，未完成部分见 `unfinished`。
 不含墙钟时间：耗时打印在终端，避免破坏逐字节可复现。
 
 ### 3.7 `summary.md`
