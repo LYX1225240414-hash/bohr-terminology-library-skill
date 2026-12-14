@@ -797,6 +797,17 @@ def _req_access(ctx, req):
 
 # ---------------------------------------------------------------- 汇总产物
 
+def source_access_status(s: dict) -> str:
+    """题面口径的四种来源状态：read / unread / missing / access_failed。"""
+    if s.get("resolve_error") or (s.get("path") and not s.get("resolved")):
+        return "access_failed"
+    if (s.get("access") or "full_text") != "full_text":
+        return "unread"
+    if not s.get("path"):
+        return "missing"
+    return "read"
+
+
 def collect_artifacts(ctx: Context) -> dict:
     terms = sorted(ctx.terms, key=lambda t: t["term_id"])
     evidence = [ctx.evidence[k] for k in sorted(ctx.evidence)]
@@ -811,6 +822,7 @@ def collect_artifacts(ctx: Context) -> dict:
             "identifier": s.get("identifier", ""),
             "language": s.get("language", ""),
             "access": s.get("access", "full_text"),
+            "access_status": source_access_status(s),
             "read_scope": s.get("read_scope", ""),
             "path": s.get("path"),
             "declared_in": s.get("declared_in"),
