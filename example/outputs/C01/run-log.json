@@ -1,0 +1,49 @@
+{
+  "case_id": "C01",
+  "counts": {
+    "changes": 2,
+    "evidence": 5,
+    "issues": 4,
+    "pending": 2,
+    "sources": 3,
+    "terms": 5
+  },
+  "inputs": [
+    {
+      "path": "existing-evidence.json",
+      "sha256": "9f7bd62f9c5e6c39a9870c09b5c264f33453cbed6bd455923a25b6384b1c69ec"
+    },
+    {
+      "path": "existing-library.json",
+      "sha256": "cd0f5de872f2e9dab3bb815e30ba2bef3418cfe67ae5106181a5f4b7a180e56a"
+    },
+    {
+      "path": "input.json",
+      "sha256": "65ccead8b6ab522649e871d87a519bce2ae2c09dae5f543e7d67cdf3eb8af56b"
+    },
+    {
+      "path": "materials/reading-note-01.md",
+      "sha256": "2f8862df6fc410a2624c5b2e63357ba819b3b50a8b7a411da9ec50fd8171ba55"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "58f07e9e06149dcf5ff4d907856029b2538876ba3b206ef39ba85376628f4489"
+    }
+  ],
+  "mode": "audit",
+  "network": false,
+  "notes": [
+    "产物不含墙钟时间，保证同输入逐字节可复现；耗时打印在终端。"
+  ],
+  "python": "3.13",
+  "schema_version": "1.0",
+  "status": "ok",
+  "steps": [
+    "audit: 旧表逐行复核/重复合并/对应核对"
+  ],
+  "tool": "termlib/1.0 (python stdlib only)",
+  "unfinished": [
+    "evidence_unverifiable",
+    "no_source"
+  ]
+}
