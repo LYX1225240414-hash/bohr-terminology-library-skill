@@ -1,0 +1,62 @@
+{
+  "case_id": "C01",
+  "count": 3,
+  "note": "来源卡与 sources.json 是同一份材料的阅读版与结构化版，按一条计，不重复计数。",
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "access": "full_text",
+      "declared_in": "sources.json",
+      "entry_alias_of": null,
+      "entry_group": "note-self-2026-014",
+      "identifier": "NOTE-SELF-2026-014",
+      "kind": "self_authored_note",
+      "language": "zh-Hans",
+      "note": "自编流程验证材料，不构成学术出处。",
+      "path": "materials/reading-note-01.md",
+      "read_scope": "全文（6 节，含未展开点）",
+      "resolved": true,
+      "sha256_actual": "2f8862df6fc410a2624c5b2e63357ba819b3b50a8b7a411da9ec50fd8171ba55",
+      "sha256_declared": "2f8862df6fc410a2624c5b2e63357ba819b3b50a8b7a411da9ec50fd8171ba55",
+      "source_id": "SRC-01",
+      "title": "阅读笔记 01｜氮气吸附表征中的常用量",
+      "year": 2026
+    },
+    {
+      "access": "abstract_only",
+      "declared_in": "sources.json",
+      "entry_alias_of": null,
+      "entry_group": "paper-2026-001",
+      "identifier": "DOI 10.0000/demo.2026.001",
+      "kind": "journal_article",
+      "language": "en",
+      "note": "仅取得摘要，未取得全文；摘要不含定义句与数值表。",
+      "path": null,
+      "read_scope": "仅摘要",
+      "resolved": false,
+      "sha256_actual": null,
+      "sha256_declared": null,
+      "source_id": "SRC-02",
+      "title": "有序介孔碳的孔结构表征与气体吸附行为（示例期刊版条目）",
+      "year": 2025
+    },
+    {
+      "access": "abstract_only",
+      "declared_in": "sources.json",
+      "entry_alias_of": null,
+      "entry_group": "paper-2026-001",
+      "identifier": "PREPRINT 2026.001",
+      "kind": "preprint",
+      "language": "en",
+      "note": "与 SRC-02 同一论文的不同入口，不重复计数。",
+      "path": null,
+      "read_scope": "仅摘要",
+      "resolved": false,
+      "sha256_actual": null,
+      "sha256_declared": null,
+      "source_id": "SRC-03",
+      "title": "Pore structure characterization of ordered mesoporous carbon（预印本入口，同一论文）",
+      "year": 2025
+    }
+  ]
+}
