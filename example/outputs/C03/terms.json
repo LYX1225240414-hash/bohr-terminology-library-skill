@@ -1,0 +1,130 @@
+{
+  "case_id": "C03",
+  "counts": {
+    "changes": 6,
+    "evidence": 8,
+    "issues": 2,
+    "pending": 4,
+    "sources": 3,
+    "terms": 6
+  },
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "generated_by": "scripts/run_case.py",
+  "library_version": 2,
+  "review_status_counts": {
+    "verified_definition_only": 1,
+    "verified_pair_in_material": 5
+  },
+  "schema_version": "1.0",
+  "subfield": "气体吸附表征",
+  "terms": [
+    {
+      "aliases": [
+        "等温吸附线"
+      ],
+      "definition": "恒温下平衡吸附量随相对压力变化的曲线。",
+      "en": "adsorption isotherm",
+      "evidence_ids": [
+        "EVD-SRC-01-001"
+      ],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "气体吸附表征",
+      "term_id": "L01",
+      "usage_boundary": "须注明温度与吸附质。",
+      "zh": "吸附等温线"
+    },
+    {
+      "aliases": [
+        "比表面"
+      ],
+      "definition": "单位质量样品的总表面积。",
+      "en": "specific surface area",
+      "evidence_ids": [
+        "EVD-SRC-01-002"
+      ],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "气体吸附表征",
+      "term_id": "L02",
+      "usage_boundary": "须写明 BET 取点区间。",
+      "zh": "比表面积"
+    },
+    {
+      "aliases": [
+        "孔容"
+      ],
+      "definition": "样品中孔的体积总量，常用单位 cm3 g-1。",
+      "en": "total pore volume",
+      "evidence_ids": [
+        "EVD-SRC-01-003"
+      ],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "L03",
+      "usage_boundary": "不含颗粒间空隙。",
+      "zh": "总孔容"
+    },
+    {
+      "aliases": [
+        "中孔"
+      ],
+      "definition": "孔宽介于 2 nm 与 50 nm 之间的孔。",
+      "en": "mesopore",
+      "evidence_ids": [
+        "EVD-SRC-01-004",
+        "EVD-SRC-01-007"
+      ],
+      "merged_from": [
+        "L07"
+      ],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "L04",
+      "usage_boundary": "分界口径须注明来源。",
+      "zh": "介孔"
+    },
+    {
+      "aliases": [],
+      "definition": "孔宽小于 2 nm 的孔。",
+      "en": "micropore",
+      "evidence_ids": [
+        "EVD-SRC-01-005"
+      ],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "L05",
+      "usage_boundary": "孔宽不大于 2 nm 的孔（常用分界口径，开闭按原文）",
+      "zh": "微孔"
+    },
+    {
+      "aliases": [],
+      "definition": "孔体积或孔面积随孔宽变化的分布。",
+      "en": "pore size distribution",
+      "evidence_ids": [
+        "EVD-SRC-01-006"
+      ],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "verified_definition_only",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "L06",
+      "usage_boundary": "不同模型结果不可互比。",
+      "zh": "孔径分布"
+    }
+  ],
+  "tool": "termlib/1.0 (python stdlib only)"
+}
