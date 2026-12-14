@@ -1,0 +1,12 @@
+{
+  "case_id": "C01",
+  "mode": "audit",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "subfield": "气体吸附表征",
+  "library_version": 1,
+  "scope_note": "按申报范围核对旧表：只判断能否回查、概念是否对应、边界是否与原文一致；不改写原文、不扩大范围。",
+  "sources_file": "sources.json",
+  "existing_library": "existing-library.json",
+  "existing_evidence": "existing-evidence.json",
+  "output_dir": "/app/output"
+}
