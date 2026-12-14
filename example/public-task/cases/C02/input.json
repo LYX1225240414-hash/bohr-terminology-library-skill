@@ -1,0 +1,18 @@
+{
+  "case_id": "C02",
+  "mode": "build",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "subfield": "气体吸附表征",
+  "target_count": 6,
+  "library_version": 1,
+  "scope_note": "只处理氮气/氩气物理吸附所涉及的孔结构量与常用孔分类；不处理化学吸附、催化活性位点与孔径反演算法实现。",
+  "materials_dir": "materials",
+  "sources_file": "sources.json",
+  "candidates_file": "candidates.json",
+  "output_dir": "/app/output",
+  "forbidden": [
+    "不得为凑满 target_count 编造词条或引文",
+    "关键词出现不等同于定义",
+    "未取得全文的来源只能登记为待补证"
+  ]
+}
