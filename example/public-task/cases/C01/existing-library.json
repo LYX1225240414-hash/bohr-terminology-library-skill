@@ -1,0 +1,83 @@
+{
+  "library_version": 0,
+  "note": "7 行主办方情景模拟的旧表，含重复表达、待核对的中英对应、缺少来源的旧笔记条目。",
+  "terms": [
+    {
+      "term_id": "L01",
+      "zh": "吸附等温线",
+      "en": "adsorption isotherm",
+      "subfield": "气体吸附表征",
+      "definition": "恒温下平衡吸附量随相对压力变化的曲线。",
+      "usage_boundary": "须注明温度与吸附质。",
+      "aliases": [],
+      "evidence_id": "E01",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L02",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "气体吸附表征",
+      "definition": "单位质量样品的总表面积。",
+      "usage_boundary": "须写明 BET 取点区间。",
+      "aliases": ["比表面"],
+      "evidence_id": "E02",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L03",
+      "zh": "孔容",
+      "en": "pore diameter",
+      "subfield": "孔结构",
+      "definition": "样品中孔的体积总量，常用单位 cm3 g-1。",
+      "usage_boundary": "不含颗粒间空隙。",
+      "aliases": [],
+      "evidence_id": "E03",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L04",
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "孔结构",
+      "definition": "孔宽不大于 2 nm 的孔。",
+      "usage_boundary": "按常用分界口径，报告须写明开闭。",
+      "aliases": [],
+      "evidence_id": "E04",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L05",
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "孔结构",
+      "definition": "低相对压力区即快速吸附的孔。",
+      "usage_boundary": "同上。",
+      "aliases": [],
+      "evidence_id": "E05",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L06",
+      "zh": "单层吸附容量",
+      "en": "monolayer capacity",
+      "subfield": "气体吸附表征",
+      "definition": "表面铺满单分子层时的吸附量。",
+      "usage_boundary": "依赖 BET 取点区间与分子截面积。",
+      "aliases": [],
+      "evidence_id": "E06",
+      "origin": "existing"
+    },
+    {
+      "term_id": "L07",
+      "zh": "滞后环",
+      "en": "hysteresis loop",
+      "subfield": "孔结构",
+      "definition": "",
+      "usage_boundary": "",
+      "aliases": [],
+      "evidence_id": null,
+      "origin": "old_note_without_source"
+    }
+  ]
+}
