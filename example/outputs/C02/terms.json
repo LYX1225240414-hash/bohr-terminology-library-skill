@@ -1,0 +1,126 @@
+{
+  "case_id": "C02",
+  "counts": {
+    "changes": 0,
+    "evidence": 10,
+    "issues": 2,
+    "pending": 3,
+    "sources": 1,
+    "terms": 6
+  },
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "generated_by": "scripts/run_case.py",
+  "library_version": 1,
+  "review_status_counts": {
+    "verified_definition_only": 1,
+    "verified_pair_in_material": 5
+  },
+  "schema_version": "1.0",
+  "subfield": "气体吸附表征",
+  "terms": [
+    {
+      "aliases": [
+        "等温吸附线"
+      ],
+      "definition": "恒温下，吸附质在固体表面上的平衡吸附量随相对压力 p/p0 变化的曲线，用于推断孔结构与表面性质。",
+      "en": "adsorption isotherm",
+      "evidence_ids": [
+        "EVD-SRC-01-001",
+        "EVD-SRC-01-002"
+      ],
+      "merged_from": [],
+      "origin": "built",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "气体吸附表征",
+      "term_id": "TRM-C02-0001",
+      "usage_boundary": "必须注明温度、吸附质与单位质量基准；不同温度测得的等温线不可合并为一条比较。",
+      "zh": "吸附等温线"
+    },
+    {
+      "aliases": [
+        "比表面"
+      ],
+      "definition": "单位质量样品所具有的总表面积，常由多点 BET 法在 0.05 至 0.30 的相对压力区间取点计算，单位 m2 g-1。",
+      "en": "specific surface area",
+      "evidence_ids": [
+        "EVD-SRC-01-003",
+        "EVD-SRC-01-004"
+      ],
+      "merged_from": [],
+      "origin": "built",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "气体吸附表征",
+      "term_id": "TRM-C02-0002",
+      "usage_boundary": "只代表吸附质可及的表面；微孔材料易被低估，报告须写明取点区间与所用模型。",
+      "zh": "比表面积"
+    },
+    {
+      "aliases": [],
+      "definition": "孔体积或孔面积随孔宽变化的分布，通常由等温线的脱附支按选定模型反演得到。",
+      "en": "pore size distribution",
+      "evidence_ids": [
+        "EVD-SRC-01-005"
+      ],
+      "merged_from": [],
+      "origin": "built",
+      "review_status": "verified_definition_only",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "TRM-C02-0003",
+      "usage_boundary": "不同模型给出的结果不可直接互比；换模型必须重算，不与另一条吸附支的结果混用。",
+      "zh": "孔径分布"
+    },
+    {
+      "aliases": [],
+      "definition": "孔宽不大于 2 nm 的孔；其吸附在低相对压力区即快速上升，表现为微孔填充。",
+      "en": "micropore",
+      "evidence_ids": [
+        "EVD-SRC-01-006",
+        "EVD-SRC-01-007"
+      ],
+      "merged_from": [],
+      "origin": "built",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "TRM-C02-0004",
+      "usage_boundary": "孔宽分界按常用口径，引用时须写明 2 nm 的开闭表述，避免与严格小于混用。",
+      "zh": "微孔"
+    },
+    {
+      "aliases": [],
+      "definition": "孔宽介于 2 nm 与 50 nm 之间的孔。",
+      "en": "mesopore",
+      "evidence_ids": [
+        "EVD-SRC-01-008"
+      ],
+      "merged_from": [],
+      "origin": "built",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "TRM-C02-0005",
+      "usage_boundary": "与微孔、大孔的界线依赖所选分界口径；报告中须注明口径来源，不跨口径比较。",
+      "zh": "介孔"
+    },
+    {
+      "aliases": [],
+      "definition": "由 p/p0 接近饱和时的吸附量换算得到的全部孔体积，单位 cm3 g-1。",
+      "en": "total pore volume",
+      "evidence_ids": [
+        "EVD-SRC-01-009"
+      ],
+      "merged_from": [],
+      "origin": "built",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "TRM-C02-0006",
+      "usage_boundary": "不包含颗粒之间的空隙；压实或研磨会改变颗粒间空隙，但不改变总孔容。",
+      "zh": "总孔容"
+    }
+  ],
+  "tool": "termlib/1.0 (python stdlib only)"
+}
