@@ -1,0 +1,13 @@
+{
+  "case_id": "C03",
+  "mode": "maintain",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "subfield": "气体吸附表征",
+  "library_version": 2,
+  "scope_note": "在 v1 整理版上按 6 项公开请求做补证、修订与扩充；保留稳定 ID 与修改前后值。",
+  "sources_file": "../C01/sources.json",
+  "existing_library": "library-v1.json",
+  "existing_evidence": "library-v1-evidence.json",
+  "change_requests": "change-requests.json",
+  "output_dir": "/app/output"
+}
