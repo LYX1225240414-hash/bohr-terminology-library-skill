@@ -227,7 +227,24 @@ def main(out_dir: str, case_path: str) -> int:
     if bad:
         problems.append("小结含无法复算的数字：%s" % ", ".join(sorted(set(bad))))
 
-    # 10 run-log
+    # 10 来源访问状态可复算
+    for s in sources:
+        if "access_status" not in s:
+            problems.append("来源 %s 缺 access_status" % s.get("source_id"))
+            continue
+        if (s.get("access") or "full_text") != "full_text":
+            expect = "unread"
+        elif not s.get("path"):
+            expect = "missing"
+        elif s["source_id"] in texts:
+            expect = "read"
+        else:
+            expect = "access_failed"
+        if s["access_status"] != expect:
+            problems.append("来源 %s 访问状态不符：记录 %s / 复算 %s"
+                            % (s["source_id"], s["access_status"], expect))
+
+    # 11 run-log
     for k in ("case_id", "mode", "inputs", "counts", "status", "network"):
         if k not in runlog:
             problems.append("run-log.json 缺字段 %s" % k)
