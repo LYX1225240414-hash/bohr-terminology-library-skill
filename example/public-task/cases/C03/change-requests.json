@@ -1,0 +1,56 @@
+{
+  "version_to": 2,
+  "note": "6 项公开请求，与 task.md 的 C03 环节一一对应；全部请求只能做有依据的改动，做不成的登记为待补证。",
+  "requests": [
+    {
+      "request_id": "CR1",
+      "type": "verify_pairing",
+      "term_id": "L03",
+      "note": "核对孔容的中英对应"
+    },
+    {
+      "request_id": "CR2",
+      "type": "merge_duplicates",
+      "scope": { "zh": "中孔" },
+      "target_term_id": "L04",
+      "justification": "中孔与介孔是 mesopore 的两个中文表达，材料只出现「介孔」；保留 L04 为正式条目，中孔记为别名，避免同一概念两条 ID。"
+    },
+    {
+      "request_id": "CR3",
+      "type": "dedupe_sources",
+      "note": "处理同一论文的不同入口（期刊版 SRC-02 / 预印本 SRC-03）"
+    },
+    {
+      "request_id": "CR4",
+      "type": "verify_numeric_boundary",
+      "term_id": "L05",
+      "target_boundary": "孔宽不大于 2 nm 的孔（常用分界口径，开闭按原文）",
+      "note": "核对孔宽边界 2 nm 的开闭"
+    },
+    {
+      "request_id": "CR5",
+      "type": "add_term",
+      "candidate": {
+        "zh": "滞后环",
+        "en": "hysteresis loop",
+        "subfield": "孔结构",
+        "definition": "吸附支与脱附支不重合形成的环状区段，类型由 IUPAC 归类。",
+        "usage_boundary": "类型划分与判定阈值依赖模型。",
+        "aliases": ["吸附滞后环"],
+        "evidence": [
+          {
+            "source_id": "SRC-01",
+            "kind": "occurrence",
+            "quote": "滞后环在本笔记中只被提到一次，用来描述吸附支与脱附支不重合的区段；本笔记没有给出滞后环的判定阈值、类型划分或适用条件。"
+          }
+        ]
+      },
+      "note": "尝试新增回滞环"
+    },
+    {
+      "request_id": "CR6",
+      "type": "check_access_limits",
+      "note": "说明未取得全文的影响"
+    }
+  ]
+}
