@@ -1,0 +1,106 @@
+{
+  "case_id": "C01",
+  "counts": {
+    "changes": 2,
+    "evidence": 5,
+    "issues": 4,
+    "pending": 2,
+    "sources": 3,
+    "terms": 5
+  },
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "generated_by": "scripts/run_case.py",
+  "library_version": 1,
+  "review_status_counts": {
+    "needs_external_source": 1,
+    "verified_pair_in_material": 4
+  },
+  "schema_version": "1.0",
+  "subfield": "气体吸附表征",
+  "terms": [
+    {
+      "aliases": [],
+      "definition": "恒温下平衡吸附量随相对压力变化的曲线。",
+      "en": "adsorption isotherm",
+      "evidence_ids": [
+        "EVD-SRC-01-001"
+      ],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "气体吸附表征",
+      "term_id": "L01",
+      "usage_boundary": "须注明温度与吸附质。",
+      "zh": "吸附等温线"
+    },
+    {
+      "aliases": [
+        "比表面"
+      ],
+      "definition": "单位质量样品的总表面积。",
+      "en": "specific surface area",
+      "evidence_ids": [
+        "EVD-SRC-01-002"
+      ],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "气体吸附表征",
+      "term_id": "L02",
+      "usage_boundary": "须写明 BET 取点区间。",
+      "zh": "比表面积"
+    },
+    {
+      "aliases": [],
+      "definition": "样品中孔的体积总量，常用单位 cm3 g-1。",
+      "en": "total pore volume",
+      "evidence_ids": [
+        "EVD-SRC-01-003"
+      ],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "L03",
+      "usage_boundary": "不含颗粒间空隙。",
+      "zh": "孔容"
+    },
+    {
+      "aliases": [],
+      "definition": "孔宽不大于 2 nm 的孔。",
+      "en": "micropore",
+      "evidence_ids": [
+        "EVD-SRC-01-004",
+        "EVD-SRC-01-005"
+      ],
+      "merged_from": [
+        "L05"
+      ],
+      "origin": "existing",
+      "review_status": "verified_pair_in_material",
+      "status": "collected",
+      "subfield": "孔结构",
+      "term_id": "L04",
+      "usage_boundary": "按常用分界口径，报告须写明开闭。",
+      "zh": "微孔"
+    },
+    {
+      "aliases": [],
+      "definition": "表面铺满单分子层时的吸附量。",
+      "en": "monolayer capacity",
+      "evidence_ids": [],
+      "merged_from": [],
+      "origin": "existing",
+      "review_status": "needs_external_source",
+      "status": "collected",
+      "subfield": "气体吸附表征",
+      "term_id": "L06",
+      "usage_boundary": "依赖 BET 取点区间与分子截面积。",
+      "zh": "单层吸附容量"
+    }
+  ],
+  "tool": "termlib/1.0 (python stdlib only)"
+}
