@@ -1,0 +1,225 @@
+{
+  "case_id": "C03",
+  "evidence": [
+    {
+      "evidence_id": "EVD-SRC-01-001",
+      "locator": {
+        "char_end": 214,
+        "char_start": 161,
+        "line_end": 9,
+        "line_start": 9,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-002",
+      "locator": {
+        "char_end": 351,
+        "char_start": 295,
+        "line_end": 15,
+        "line_start": 15,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-003",
+      "locator": {
+        "char_end": 724,
+        "char_start": 667,
+        "line_end": 33,
+        "line_start": 33,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-004",
+      "locator": {
+        "char_end": 622,
+        "char_start": 521,
+        "line_end": 27,
+        "line_start": 27,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-005",
+      "locator": {
+        "char_end": 622,
+        "char_start": 521,
+        "line_end": 27,
+        "line_start": 27,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-006",
+      "locator": {
+        "char_end": 462,
+        "char_start": 420,
+        "line_end": 21,
+        "line_start": 21,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-007",
+      "locator": {
+        "char_end": 592,
+        "char_start": 556,
+        "line_end": 27,
+        "line_start": 27,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    },
+    {
+      "evidence_id": "EVD-SRC-01-008",
+      "locator": {
+        "char_end": 836,
+        "char_start": 777,
+        "line_end": 39,
+        "line_start": 39,
+        "path": "materials/reading-note-01.md"
+      },
+      "match": "verbatim",
+      "source_id": "SRC-01"
+    }
+  ],
+  "result": {
+    "changes_count": 6,
+    "domain": "多孔材料的气体吸附与孔结构表征",
+    "evidence_count": 8,
+    "issues": [
+      {
+        "code": "zh_not_in_material",
+        "detail": "条目中文词形未在证据原文中出现（中孔），只按同义概念归并，未据关键词新增定义",
+        "issue_id": "ISS-C03-001",
+        "severity": "warning",
+        "where": "L07"
+      },
+      {
+        "code": "keyword_only_occurrence",
+        "detail": "证据只声明为词形出现，没有定义或用法句",
+        "issue_id": "ISS-C03-002",
+        "severity": "warning",
+        "where": "TRM-C03-0001"
+      }
+    ],
+    "issues_count": 2,
+    "library_version": 2,
+    "mode": "maintain",
+    "pending": [
+      {
+        "pending_id": "PND-C03-001",
+        "reason_code": "boundary_conflict",
+        "zh": "微孔"
+      },
+      {
+        "pending_id": "PND-C03-002",
+        "reason_code": "keyword_only_occurrence",
+        "zh": "滞后环"
+      },
+      {
+        "pending_id": "PND-C03-003",
+        "reason_code": "abstract_only",
+        "zh": "有序介孔碳的孔结构表征与气体吸附行为（示例期刊版条目）"
+      },
+      {
+        "pending_id": "PND-C03-004",
+        "reason_code": "abstract_only",
+        "zh": "Pore structure characterization of ordered mesoporous carbon（预印本入口，同一论文）"
+      }
+    ],
+    "pending_count": 4,
+    "review_status_counts": {
+      "verified_definition_only": 1,
+      "verified_pair_in_material": 5
+    },
+    "sources_count": 3,
+    "subfield": "气体吸附表征",
+    "table": [
+      {
+        "en": "adsorption isotherm",
+        "evidence_ids": [
+          "EVD-SRC-01-001"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "气体吸附表征",
+        "term_id": "L01",
+        "zh": "吸附等温线"
+      },
+      {
+        "en": "specific surface area",
+        "evidence_ids": [
+          "EVD-SRC-01-002"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "气体吸附表征",
+        "term_id": "L02",
+        "zh": "比表面积"
+      },
+      {
+        "en": "total pore volume",
+        "evidence_ids": [
+          "EVD-SRC-01-003"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "孔结构",
+        "term_id": "L03",
+        "zh": "总孔容"
+      },
+      {
+        "en": "mesopore",
+        "evidence_ids": [
+          "EVD-SRC-01-004",
+          "EVD-SRC-01-007"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "孔结构",
+        "term_id": "L04",
+        "zh": "介孔"
+      },
+      {
+        "en": "micropore",
+        "evidence_ids": [
+          "EVD-SRC-01-005"
+        ],
+        "review_status": "verified_pair_in_material",
+        "subfield": "孔结构",
+        "term_id": "L05",
+        "zh": "微孔"
+      },
+      {
+        "en": "pore size distribution",
+        "evidence_ids": [
+          "EVD-SRC-01-006"
+        ],
+        "review_status": "verified_definition_only",
+        "subfield": "孔结构",
+        "term_id": "L06",
+        "zh": "孔径分布"
+      }
+    ],
+    "terms_count": 6
+  },
+  "status": "ok",
+  "uncertainties": [
+    "1 条只在材料内取得中文侧定义，中英对应未经原文同句对照，评审状态为 verified_definition_only。",
+    "来源 SRC-02, SRC-03 仅摘要级访问，相关结论不外推到全文。",
+    "来源 SRC-01 为自编流程验证材料，不构成学术出处。",
+    "4 条待补证项的原因码与下一步见 pending.json，不因数量目标凑数。"
+  ]
+}
